@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="eng">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, inital-scale=1.0"> <!--this makes it fit to the users resolution-->
+    <meta name="description" content="Join up for a chance to shape humanities future with FICIST Incorporated!">
+    <title>Pioneer Recruitment</title>
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/contact.css">
+</head>
+<body>
+    <header>
+        <h1>Pioneer Program</h1>
+        <input id="hamburger_checkbox" type="checkbox">
+        <label for="hamburger_checkbox" id="hamburger_icon">
+            <img src="images/menu-check.png" alt="Menu" width="48" height="48"> <!--icon for the drop down menu-->
+            <span class="srt-only"> Toggle navigation</span> <!--accessibility feature for screen reading-->
+        </label>
+
+        <nav>
+            <a href="index.html">Home</a>
+             <a href="gallery.html">Gallery</a>
+             <a href="about.html" >About</a>
+             <a class="active_nav" href="contact.html" >Contact Us</a>
+        </nav>
+    </header>
+
+    <form>
+        <h2>Interested? Join now!</h2>
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" placeholder="Registered Earth Name">
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" placeholder="Personal Internet Mailbox">
+        <label for="phone">Phone:</label>
+        <input type="tel" id="phone" name="phone" placeholder="Earth Phone Number">
+        <label for="message">Message:</label>
+        <textarea id="message" name="message" placeholder="Submit canidate message"></textarea>
+        <button type="Submit">Send Application</button>
+    </form>
+</body>
