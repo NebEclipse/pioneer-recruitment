@@ -42,7 +42,7 @@ aside a:hover {
     max-width: 100%;
     height: auto;
     object-fit: cover;
-    object-position: center;
+    object-position: absolute;
     inset: 0;
     border: 8px solid #222;
     box-sizing: border-box;

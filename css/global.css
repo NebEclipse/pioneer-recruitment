@@ -87,11 +87,11 @@ nav {
 }
 
 nav a {
-    font-family: "Comic Sans MS", cursive, sans-serif;
+    font-family: "Roboto", Arial, Helvetica, sans-serif;
     font-size: 18px;
+    font-weight: bold;
     color: #5F668C;
     background-color: #FA9549;
-    text-decoration: dotted;
     padding: 12px 24px;
     border-radius: 8px;
     transition: all 0.3s ease;
