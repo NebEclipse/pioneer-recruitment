@@ -6,7 +6,8 @@
 }
 /* Main body format */
 body {
-    font-family: "Comic Sans MS", cursive, sans-serif;
+    font-family: "Montserrat", Arial, Helvetica, sans-serif;
+    font-size: 20px;
     line-height: 1.6;
     color:black;
     background-color: #fa9549; /*background*/
@@ -44,7 +45,7 @@ footer {
 }
 
 h1 {
-    font-family: "Comic Sans MS", cursive, sans-serif;
+    font-family: "Montserrat", Arial, Helvetica, sans-serif;
     font-size: 32px;
     font-weight: bold; /*tells how bold/thick text should be*/
     /*letter-spacing: 1px;  Adjusts letter space for readability*/
@@ -90,7 +91,7 @@ nav a {
     font-size: 18px;
     color: #5F668C;
     background-color: #FA9549;
-    text-decoration: underline;
+    text-decoration: dotted;
     padding: 12px 24px;
     border-radius: 8px;
     transition: all 0.3s ease;
